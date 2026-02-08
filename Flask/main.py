@@ -14,9 +14,9 @@ def predict():
     prediction = get_length(text)
     return jsonify({"message": f"The string length of '{text}' is: " + str(prediction)}), 200
 
-@app.route('/puch', methods=['POST'])
+@app.route('/public-endpoint', methods=['POST'])
 def publish():
-    return jsonify({"message": "Puchicat ekta beral, boro beral"}), 200
+    return jsonify({"message": "Hey there, this is a publish endpoint."}), 200
 
 @app.route('/health', methods=['GET'])
 def health_check():
